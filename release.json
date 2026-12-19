@@ -1,13 +1,13 @@
 {
   "image": "ghcr.io/runlix/radarr",
   "version": "7.0.3.10918",
-  "sha": "f56d69d2c7bfb402a9e646970af6481795bd14fc",
-  "short_sha": "f56d69d",
-  "published_at": "2026-12-19T05:52:03Z",
+  "sha": "998bcabe6ddb76830dfe3a4bee8d7fea59a8d9d4",
+  "short_sha": "998bcab",
+  "published_at": "2026-12-19T13:11:53Z",
   "manifests": [
     {
       "tag": "6.1.1.10360-debug",
-      "digest": "sha256:211e8d10a9c23f6dbd69b0dc8ebff1497e6b3bed4ee53547274df49794b15c81",
+      "digest": "sha256:f7b431bca36807655f12a2f9a8bdb339b81d7c5a8f6db266a7b92bc6cd8a44ba",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -15,7 +15,7 @@
     },
     {
       "tag": "6.1.1.10360-stable",
-      "digest": "sha256:14ef8d5f7a78641872e35683ffa87b44bb43b735a5725c4ce8147f184c34d641",
+      "digest": "sha256:e49c843e538a04d7df0761d9316d6dde2633a738553ec45ac40be91833548b79",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
